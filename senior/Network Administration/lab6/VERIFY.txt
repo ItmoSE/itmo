@@ -1,0 +1,31 @@
+БЫСТРАЯ ПРОВЕРКА ГОТОВОЙ ТОПОЛОГИИ (eNSP)
+
+Запусти R1, R2 и R3. Дождись получения IPv6-адресов и маршрутов.
+Вводи команды по одной из режима <R1>, <R2>, <R3>.
+При ---- More ---- нажимай пробел до конца вывода.
+Команды ничего не меняют в конфигурации.
+Отдельные блоки без пояснений находятся в check/R1.txt, check/R2.txt, check/R3.txt.
+
+R1
+display ipv6 interface GigabitEthernet 0/0/2
+ping ipv6 2000:23::1
+ping ipv6 FE80::2E0:FCFF:FE42:5C88 -i GigabitEthernet 0/0/2
+display ipv6 neighbors
+display ipv6 routing-table
+Ожидается: UP/UP, SLAAC 2000:12::2E0:FCFF:FE4B:45DA/64; оба ping — 5/5, 0% потерь; сосед R2 на GE0/0/2; Static 2000:23::/64 через 2000:12::2.
+
+R2
+display ipv6 interface GigabitEthernet 0/0/2
+display ipv6 interface GigabitEthernet 0/0/1
+display ipv6 neighbors
+display ipv6 routing-table
+Ожидается: Оба порта UP/UP: GE0/0/2 — 2000:12::2/64, GE0/0/1 — 2000:23::2/64; соседи R1 и R3; Direct 2000:12::/64 и 2000:23::/64. На правом порту — DHCP для адресов и других параметров.
+
+R3
+display ipv6 interface GigabitEthernet 0/0/2
+display dns server
+ping ipv6 2000:12::2E0:FCFF:FE4B:45DA
+display ipv6 routing-table
+Ожидается: UP/UP, DHCPv6 2000:23::1/128; DNS типа D — 2000:23::2; ping до R1 — 5/5, 0% потерь; ::/0 через FE80::2E0:FCFF:FE42:5C87.
+
+Если после перезапуска динамические адреса изменились, возьми актуальные адреса из display ipv6 interface и подставь в ping. Если первый ping теряет пакет при разрешении соседа, повтори тест. Состояния соседей REACH и STALE допустимы.

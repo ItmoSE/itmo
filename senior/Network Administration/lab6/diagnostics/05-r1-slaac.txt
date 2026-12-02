@@ -1,0 +1,7 @@
+<R1>display ipv6 interface GigabitEthernet 0/0/2
+GigabitEthernet0/0/2 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE4B:45DA
+  Global unicast address(es):
+    2000:12::2E0:FCFF:FE4B:45DA,
+    subnet is 2000:12::/64 [SLAAC 1970-01-01 00:02:35 2592000S]

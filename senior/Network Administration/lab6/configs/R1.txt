@@ -1,0 +1,11 @@
+system-view
+sysname R1
+ipv6
+interface GigabitEthernet 0/0/2
+undo shutdown
+ipv6 enable
+ipv6 address auto link-local
+ipv6 address auto global
+quit
+ipv6 route-static 2000:23:: 64 2000:12::2
+return

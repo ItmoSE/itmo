@@ -1,0 +1,77 @@
+Результаты диагностики eNSP (выдержки, переносы строк исправлены).
+
+<AC1>display ap unauthorized record
+Unauthorized AP record:
+Total number: 2
+--------------------------------------------------------------------------------
+AP type: AP6050DN
+AP SN: 210235448310C6381A4B
+AP MAC address: 00e0-fc2f-1f00
+AP IP address: 192.168.100.63
+Record time: 2026-11-27 05:54:07
+--------------------------------------------------------------------------------
+AP type: AP6050DN
+AP SN: 210235448310F849CF6B
+AP MAC address: 00e0-fc87-2ce0
+AP IP address: 192.168.100.134
+Record time: 2026-11-27 05:53:58
+
+<AC1>display ap all
+Info: This operation may take a few seconds. Please wait for a moment.done.
+Total AP information:
+nor  : normal          [2]
+ID  MAC            Name Group     IP              Type      State STA Uptime
+0   00e0-fc2f-1f00 ap1  ap-group1 192.168.100.63  AP6050DN  nor   3   5M:41S
+1   00e0-fc87-2ce0 ap2  ap-group1 192.168.100.134 AP6050DN  nor   3   6M:43S
+Total: 2
+
+<AC1>display vap all
+WID : WLAN ID
+AP ID AP name RfID WID BSSID          Status Auth type    STA SSID
+0     ap1     0    1   00E0-FC2F-1F00 ON     WPA/WPA2-PSK 0   HCIA-WLAN
+0     ap1     1    1   00E0-FC2F-1F10 ON     WPA/WPA2-PSK 3   HCIA-WLAN
+1     ap2     0    1   00E0-FC87-2CE0 ON     WPA/WPA2-PSK 0   HCIA-WLAN
+1     ap2     1    1   00E0-FC87-2CF0 ON     WPA/WPA2-PSK 3   HCIA-WLAN
+Total: 4
+
+<AC1>display station all
+STA MAC        AP ID Ap name Rf/WLAN Band Type Rx/Tx RSSI VLAN IP address
+5489-9822-4007 1     ap2     1/1     5G   11a  0/0   -    101  192.168.101.250
+5489-9855-5903 0     ap1     1/1     5G   11a  0/0   -    101  192.168.101.253
+5489-9861-2afb 0     ap1     1/1     5G   11a  0/0   -    101  192.168.101.251
+5489-98cf-7b0f 1     ap2     1/1     5G   11a  0/0   -    101  192.168.101.248
+5489-98dd-38e6 1     ap2     1/1     5G   11a  0/0   -    101  192.168.101.249
+5489-98df-66e7 0     ap1     1/1     5G   11a  0/0   -    101  192.168.101.252
+Total: 6 2.4G: 0 5G: 6
+
+<S1>display ip pool name sta
+  Pool-name      : sta
+  Pool-No        : 0
+  Lease          : 1 Days 0 Hours 0 Minutes
+  Position       : Local           Status           : Unlocked
+  Gateway-0      : 192.168.101.254
+  Mask           : 255.255.255.0
+         Start           End     Total Used Idle(Expired) Conflict Disable
+   192.168.101.1 192.168.101.254   253   6    247(0)        0        0
+
+STA>ping 192.168.101.254
+Ping 192.168.101.254: 32 data bytes, Press Ctrl_C to break
+From 192.168.101.254: bytes=32 seq=1 ttl=255 time=157 ms
+From 192.168.101.254: bytes=32 seq=2 ttl=255 time=140 ms
+From 192.168.101.254: bytes=32 seq=3 ttl=255 time=125 ms
+--- 192.168.101.254 ping statistics ---
+  3 packet(s) transmitted
+  3 packet(s) received
+  0.00% packet loss
+  round-trip min/avg/max = 125/140/157 ms
+
+STA>ping 10.0.1.1
+Ping 10.0.1.1: 32 data bytes, Press Ctrl_C to break
+From 10.0.1.1: bytes=32 seq=1 ttl=255 time=172 ms
+From 10.0.1.1: bytes=32 seq=2 ttl=255 time=157 ms
+From 10.0.1.1: bytes=32 seq=3 ttl=255 time=141 ms
+--- 10.0.1.1 ping statistics ---
+  3 packet(s) transmitted
+  3 packet(s) received
+  0.00% packet loss
+  round-trip min/avg/max = 141/156/172 ms

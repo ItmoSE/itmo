@@ -1,0 +1,18 @@
+<R1>display ipv6 neighbors
+-----------------------------------------------------------------------------
+IPv6 Address : 2000:12::2
+Link-layer   : 00e0-fc42-5c88                     State : REACH
+Interface    : GE0/0/2                            Age   : 0
+VLAN         : -                                  CEVLAN: -
+VPN name     :                                    Is Router: TRUE
+Secure FLAG  : UN-SECURE
+
+IPv6 Address : FE80::2E0:FCFF:FE42:5C88
+Link-layer   : 00e0-fc42-5c88                     State : REACH
+Interface    : GE0/0/2                            Age   : 0
+VLAN         : -                                  CEVLAN: -
+VPN name     :                                    Is Router: TRUE
+Secure FLAG  : UN-SECURE
+
+-----------------------------------------------------------------------------
+Total: 2       Dynamic: 2       Static: 0

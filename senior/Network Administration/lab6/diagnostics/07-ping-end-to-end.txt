@@ -1,0 +1,37 @@
+<R1>ping ipv6 2000:23::1
+  PING 2000:23::1 : 56  data bytes, press CTRL_C to break
+    Reply from 2000:23::1
+    bytes=56 Sequence=1 hop limit=63  time = 150 ms
+    Reply from 2000:23::1
+    bytes=56 Sequence=2 hop limit=63  time = 40 ms
+    Reply from 2000:23::1
+    bytes=56 Sequence=3 hop limit=63  time = 30 ms
+    Reply from 2000:23::1
+    bytes=56 Sequence=4 hop limit=63  time = 30 ms
+    Reply from 2000:23::1
+    bytes=56 Sequence=5 hop limit=63  time = 30 ms
+
+  --- 2000:23::1 ping statistics ---
+    5 packet(s) transmitted
+    5 packet(s) received
+    0.00% packet loss
+    round-trip min/avg/max = 30/56/150 ms
+
+<R3>ping ipv6 2000:12::2E0:FCFF:FE4B:45DA
+  PING 2000:12::2E0:FCFF:FE4B:45DA : 56  data bytes, press CTRL_C to break
+    Reply from 2000:12::2E0:FCFF:FE4B:45DA
+    bytes=56 Sequence=1 hop limit=63  time = 30 ms
+    Reply from 2000:12::2E0:FCFF:FE4B:45DA
+    bytes=56 Sequence=2 hop limit=63  time = 30 ms
+    Reply from 2000:12::2E0:FCFF:FE4B:45DA
+    bytes=56 Sequence=3 hop limit=63  time = 30 ms
+    Reply from 2000:12::2E0:FCFF:FE4B:45DA
+    bytes=56 Sequence=4 hop limit=63  time = 20 ms
+    Reply from 2000:12::2E0:FCFF:FE4B:45DA
+    bytes=56 Sequence=5 hop limit=63  time = 30 ms
+
+  --- 2000:12::2E0:FCFF:FE4B:45DA ping statistics ---
+    5 packet(s) transmitted
+    5 packet(s) received
+    0.00% packet loss
+    round-trip min/avg/max = 20/28/30 ms

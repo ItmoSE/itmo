@@ -1,0 +1,12 @@
+system-view
+sysname R3
+ipv6
+dhcp enable
+interface GigabitEthernet 0/0/2
+undo shutdown
+ipv6 enable
+ipv6 address auto link-local
+ipv6 address auto dhcp
+ipv6 address auto global default
+quit
+return

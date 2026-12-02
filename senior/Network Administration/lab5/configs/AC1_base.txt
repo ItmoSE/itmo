@@ -1,0 +1,38 @@
+system-view
+sysname AC1
+vlan batch 100 101
+dhcp enable
+ip pool ap
+network 192.168.100.0 mask 24
+gateway-list 192.168.100.254
+quit
+interface Vlanif100
+ip address 192.168.100.254 24
+dhcp select global
+quit
+interface GigabitEthernet0/0/1
+port link-type trunk
+port trunk allow-pass vlan 100 101
+quit
+capwap source interface Vlanif100
+wlan
+ap auth-mode mac-auth
+regulatory-domain-profile name default
+country-code cn
+quit
+security-profile name HCIA-WLAN
+security wpa-wpa2 psk pass-phrase HCIA-Datacom aes
+quit
+ssid-profile name HCIA-WLAN
+ssid HCIA-WLAN
+quit
+vap-profile name HCIA-WLAN
+forward-mode direct-forward
+service-vlan vlan-id 101
+security-profile HCIA-WLAN
+ssid-profile HCIA-WLAN
+quit
+ap-group name ap-group1
+vap-profile HCIA-WLAN wlan 1 radio all
+quit
+return

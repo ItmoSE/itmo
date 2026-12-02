@@ -1,0 +1,39 @@
+=== AC1 (пользовательский режим <AC1>) ===
+screen-length 0 temporary
+display version
+display ip interface brief
+display ip pool name ap
+display ap all
+display vap all
+display station all
+display current-configuration
+
+=== S1 ===
+screen-length 0 temporary
+display ip interface brief
+display vlan
+display ip pool name sta
+display mac-address dynamic vlan 101
+display current-configuration
+
+=== S3 и S4 (на каждом) ===
+screen-length 0 temporary
+display vlan
+display port vlan
+display mac-address dynamic vlan 100
+display mac-address dynamic vlan 101
+display current-configuration
+
+=== STA1 и STA4 (по одному клиенту каждой AP; проверить по display station all) ===
+Скриншот подключения к HCIA-WLAN и полученных IPv4, маски, шлюза.
+В командной строке STA (если доступна):
+ping 192.168.101.254
+ping 10.0.1.1
+
+=== Если AP не регистрируются ===
+На AC1:
+display ap unauthorized record
+display ap all
+display ip pool name ap
+display ap online-fail-record all
+Если команда не поддерживается, используйте display ap ? и пришлите вывод.

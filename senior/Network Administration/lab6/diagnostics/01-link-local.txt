@@ -1,0 +1,19 @@
+<R1>display ipv6 interface GigabitEthernet 0/0/2
+GigabitEthernet0/0/2 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE4B:45DA
+
+<R2>display ipv6 interface GigabitEthernet 0/0/2
+GigabitEthernet0/0/2 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE42:5C88
+
+<R2>display ipv6 interface GigabitEthernet 0/0/1
+GigabitEthernet0/0/1 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE42:5C87
+
+<R3>display ipv6 interface GigabitEthernet 0/0/2
+GigabitEthernet0/0/2 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE39:33F9

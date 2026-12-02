@@ -1,0 +1,5 @@
+display ipv6 interface GigabitEthernet 0/0/2
+ping ipv6 2000:23::1
+ping ipv6 FE80::2E0:FCFF:FE42:5C88 -i GigabitEthernet 0/0/2
+display ipv6 neighbors
+display ipv6 routing-table

@@ -1,0 +1,9 @@
+<R1>display ipv6 routing-table
+Routing Table : Public
+    Destinations : 5    Routes : 5
+
+ Destination  : 2000:23::                    PrefixLength : 64
+ NextHop      : 2000:12::2                   Preference   : 60
+ Cost         : 0                            Protocol     : Static
+ RelayNextHop : ::                           TunnelID     : 0x0
+ Interface    : GigabitEthernet0/0/2          Flags        : RD

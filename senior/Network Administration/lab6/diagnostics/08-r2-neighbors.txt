@@ -1,0 +1,14 @@
+<R2>display ipv6 neighbors
+IPv6 Address : FE80::2E0:FCFF:FE39:33F9
+Link-layer   : 00e0-fc39-33f9     State : STALE
+Interface    : GE0/0/1            Age   : 0
+
+IPv6 Address : 2000:12::2E0:FCFF:FE4B:45DA
+Link-layer   : 00e0-fc4b-45da     State : STALE
+Interface    : GE0/0/2            Age   : 0
+
+IPv6 Address : FE80::2E0:FCFF:FE4B:45DA
+Link-layer   : 00e0-fc4b-45da     State : STALE
+Interface    : GE0/0/2            Age   : 0
+
+Total: 3       Dynamic: 3       Static: 0

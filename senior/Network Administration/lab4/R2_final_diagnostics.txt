@@ -1,0 +1,4 @@
+display ip interface brief
+ping 10.0.12.1
+display current-configuration
+dir

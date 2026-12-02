@@ -1,0 +1,13 @@
+system-view
+sysname S3
+vlan batch 100 101
+interface GigabitEthernet0/0/1
+port link-type trunk
+port trunk allow-pass vlan 100 101
+quit
+interface GigabitEthernet0/0/4
+port link-type trunk
+port trunk pvid vlan 100
+port trunk allow-pass vlan 100 101
+quit
+return

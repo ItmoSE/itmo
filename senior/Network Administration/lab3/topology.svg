@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280">
+<rect x="3" y="3" width="874" height="274" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172b42" text-anchor="middle">
+<text x="440" y="32" font-size="21" font-weight="bold">10.0.12.0/24</text>
+<path d="M190 125 H690" stroke="#35536e" stroke-width="3"/>
+<g fill="#25669c" stroke="#184b77" stroke-width="2">
+<rect x="70" y="86" width="120" height="78" rx="9"/><rect x="690" y="86" width="120" height="78" rx="9"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M95 105 L165 145 M95 145 L165 105 M95 118 V105 H110 M150 105 H165 V118 M95 132 V145 H110 M150 145 H165 V132"/>
+<path d="M715 105 L785 145 M715 145 L785 105 M715 118 V105 H730 M770 105 H785 V118 M715 132 V145 H730 M770 145 H785 V132"/>
+</g>
+<g font-size="22" font-weight="bold"><text x="130" y="72">R1</text><text x="750" y="72">R2</text></g>
+<g font-size="18"><text x="278" y="111">GE0/0/0</text><text x="602" y="111">GE0/0/0</text><text x="278" y="151">10.0.12.1/24</text><text x="602" y="151">10.0.12.2/24</text></g>
+<g font-size="17"><text x="130" y="191">Клиент Telnet</text><text x="750" y="191">Сервер AAA</text></g>
+<path d="M310 219 H570 l-10 -6 m10 6 -10 6" fill="none" stroke="#64748b" stroke-width="2"/>
+<text x="440" y="250" font-size="17" fill="#46586b">Telnet (TCP/23)</text>
+</g></svg>

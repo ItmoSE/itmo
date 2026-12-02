@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="375" viewBox="0 0 900 375">
+  <rect width="900" height="375" rx="8" fill="white"/>
+  <g stroke="#34495e" stroke-width="3.5" fill="none"><path d="M405 103 L172 247"/><path d="M495 103 L728 247"/></g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="17" fill="#25384b">
+    <text x="450" y="23" text-anchor="middle" font-size="22" font-weight="bold">R2</text>
+    <text x="395" y="78" text-anchor="end">GE0/0/2</text><text x="395" y="99" text-anchor="end" font-size="15">2000:12::2/64</text>
+    <text x="505" y="78">GE0/0/1</text><text x="505" y="99" font-size="15">2000:23::2/64</text>
+    <text x="152" y="216" text-anchor="middle">GE0/0/2</text><text x="748" y="216" text-anchor="middle">GE0/0/2</text>
+    <rect x="197" y="133" width="164" height="29" rx="4" fill="#eef3f8"/><text x="279" y="153" text-anchor="middle" font-size="16" font-weight="bold">2000:12::/64</text>
+    <rect x="539" y="133" width="164" height="29" rx="4" fill="#eef3f8"/><text x="621" y="153" text-anchor="middle" font-size="16" font-weight="bold">2000:23::/64</text>
+    <text x="450" y="137" text-anchor="middle" font-size="15">RA + DHCPv6</text><text x="450" y="158" text-anchor="middle" font-size="15">IPv6 routing</text>
+    <text x="127" y="301" text-anchor="middle" font-size="22" font-weight="bold">R1</text><text x="773" y="301" text-anchor="middle" font-size="22" font-weight="bold">R3</text>
+    <text x="127" y="327" text-anchor="middle" font-size="17" font-weight="bold">SLAAC</text><text x="773" y="327" text-anchor="middle" font-size="17" font-weight="bold">DHCPv6</text>
+    <text x="150" y="348" text-anchor="middle" font-size="14">2000:12::2E0:FCFF:FE4B:45DA/64</text><text x="773" y="348" text-anchor="middle" font-size="14">2000:23::1/128 (pool1)</text>
+    <text x="127" y="366" text-anchor="middle" font-size="14">Static route via R2</text><text x="773" y="366" text-anchor="middle" font-size="14">Default route via RA</text>
+  </g>
+  <g fill="#17639b" stroke="#0d426a" stroke-width="1.5"><rect x="405" y="34" width="90" height="69" rx="9"/><rect x="82" y="222" width="90" height="61" rx="9"/><rect x="728" y="222" width="90" height="61" rx="9"/></g>
+  <g fill="none" stroke="white" stroke-width="2.5"><path d="M450 44 L477 68 L450 92 L423 68 Z"/><path d="M127 229 L154 252 L127 275 L100 252 Z"/><path d="M773 229 L800 252 L773 275 L746 252 Z"/></g>
+  <g fill="white" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="23" text-anchor="middle"><text x="450" y="76">R</text><text x="127" y="260">R</text><text x="773" y="260">R</text></g>
+</svg>

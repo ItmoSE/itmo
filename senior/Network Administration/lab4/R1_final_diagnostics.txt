@@ -1,0 +1,11 @@
+display ip interface brief
+ping 10.0.12.2
+dir
+ftp 10.0.12.2
+
+Логин: ftp-client
+Пароль: Huawei@123
+
+ascii
+dir
+bye

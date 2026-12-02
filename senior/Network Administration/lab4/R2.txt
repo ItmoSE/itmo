@@ -1,0 +1,14 @@
+system-view
+sysname R2
+interface GigabitEthernet0/0/0
+ip address 10.0.12.2 24
+undo shutdown
+quit
+ftp server enable
+aaa
+local-user ftp-client password cipher Huawei@123
+local-user ftp-client privilege level 15
+local-user ftp-client service-type ftp
+local-user ftp-client ftp-directory flash:/
+quit
+return

@@ -1,0 +1,27 @@
+system-view
+sysname R2
+interface GigabitEthernet0/0/0
+ip address 10.0.12.2 24
+undo shutdown
+quit
+aaa
+authentication-scheme datacom
+authentication-mode local
+quit
+authorization-scheme datacom
+authorization-mode local
+quit
+domain datacom
+authentication-scheme datacom
+authorization-scheme datacom
+quit
+local-user hcia@datacom password cipher HCIA-Datacom
+local-user hcia@datacom service-type telnet
+local-user hcia@datacom privilege level 3
+quit
+telnet server enable
+user-interface vty 0 4
+authentication-mode aaa
+protocol inbound telnet
+quit
+return

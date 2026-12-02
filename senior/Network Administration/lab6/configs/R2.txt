@@ -1,0 +1,26 @@
+system-view
+sysname R2
+ipv6
+dhcp enable
+dhcpv6 pool pool1
+address prefix 2000:23::/64
+dns-server 2000:23::2
+quit
+interface GigabitEthernet 0/0/2
+undo shutdown
+ipv6 enable
+ipv6 address auto link-local
+ipv6 address 2000:12::2 64
+undo ipv6 nd ra halt
+quit
+interface GigabitEthernet 0/0/1
+undo shutdown
+ipv6 enable
+ipv6 address auto link-local
+ipv6 address 2000:23::2 64
+dhcpv6 server pool1
+ipv6 nd autoconfig managed-address-flag
+ipv6 nd autoconfig other-flag
+undo ipv6 nd ra halt
+quit
+return

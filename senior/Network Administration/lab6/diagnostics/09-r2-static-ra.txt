@@ -1,0 +1,25 @@
+<R2>display ipv6 interface GigabitEthernet 0/0/2
+  Global unicast address(es):
+    2000:12::2, subnet is 2000:12::/64
+  ND router advertisements live for 1800 seconds
+  Hosts use stateless autoconfig for addresses
+
+<R2>display ipv6 interface GigabitEthernet 0/0/1
+  Global unicast address(es):
+    2000:23::2, subnet is 2000:23::/64
+  ND router advertisements live for 1800 seconds
+  Hosts use DHCP to obtain routable addresses.
+  Hosts use DHCP to obtain other configuration.
+
+<R2>display ipv6 routing-table
+ Destination  : 2000:12::                    PrefixLength : 64
+ NextHop      : 2000:12::2                   Preference   : 0
+ Cost         : 0                            Protocol     : Direct
+ RelayNextHop : ::                           TunnelID     : 0x0
+ Interface    : GigabitEthernet0/0/2          Flags        : D
+
+ Destination  : 2000:23::                    PrefixLength : 64
+ NextHop      : 2000:23::2                   Preference   : 0
+ Cost         : 0                            Protocol     : Direct
+ RelayNextHop : ::                           TunnelID     : 0x0
+ Interface    : GigabitEthernet0/0/1          Flags        : D

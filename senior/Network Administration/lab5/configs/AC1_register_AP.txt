@@ -1,0 +1,11 @@
+system-view
+wlan
+ap-id 0 ap-mac 00e0-fc2f-1f00
+ap-name ap1
+ap-group ap-group1
+quit
+ap-id 1 ap-mac 00e0-fc87-2ce0
+ap-name ap2
+ap-group ap-group1
+quit
+return

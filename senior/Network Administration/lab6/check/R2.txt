@@ -1,0 +1,4 @@
+display ipv6 interface GigabitEthernet 0/0/2
+display ipv6 interface GigabitEthernet 0/0/1
+display ipv6 neighbors
+display ipv6 routing-table

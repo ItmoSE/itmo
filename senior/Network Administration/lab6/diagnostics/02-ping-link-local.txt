@@ -1,0 +1,18 @@
+<R1>ping ipv6 FE80::2E0:FCFF:FE42:5C88 -i GigabitEthernet 0/0/2
+  PING FE80::2E0:FCFF:FE42:5C88 : 56  data bytes, press CTRL_C to break
+    Reply from FE80::2E0:FCFF:FE42:5C88
+    bytes=56 Sequence=1 hop limit=64  time = 20 ms
+    Reply from FE80::2E0:FCFF:FE42:5C88
+    bytes=56 Sequence=2 hop limit=64  time = 20 ms
+    Reply from FE80::2E0:FCFF:FE42:5C88
+    bytes=56 Sequence=3 hop limit=64  time = 20 ms
+    Reply from FE80::2E0:FCFF:FE42:5C88
+    bytes=56 Sequence=4 hop limit=64  time = 20 ms
+    Reply from FE80::2E0:FCFF:FE42:5C88
+    bytes=56 Sequence=5 hop limit=64  time = 30 ms
+
+  --- FE80::2E0:FCFF:FE42:5C88 ping statistics ---
+    5 packet(s) transmitted
+    5 packet(s) received
+    0.00% packet loss
+    round-trip min/avg/max = 20/22/30 ms

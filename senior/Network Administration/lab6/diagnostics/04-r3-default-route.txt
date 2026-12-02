@@ -1,0 +1,9 @@
+<R3>display ipv6 routing-table
+Routing Table : Public
+    Destinations : 4    Routes : 4
+
+ Destination  : ::                           PrefixLength : 0
+ NextHop      : FE80::2E0:FCFF:FE42:5C87     Preference   : 64
+ Cost         : 0                            Protocol     : Unr
+ RelayNextHop : ::                           TunnelID     : 0x0
+ Interface    : GigabitEthernet0/0/2          Flags        : D

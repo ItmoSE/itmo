@@ -1,0 +1,15 @@
+<R3>display ipv6 interface GigabitEthernet 0/0/2
+GigabitEthernet0/0/2 current state : UP
+IPv6 protocol current state : UP
+IPv6 is enabled, link-local address is FE80::2E0:FCFF:FE39:33F9
+  Global unicast address(es):
+    2000:23::1, subnet is 2000:23::1/128
+
+<R3>display dns server
+Type:
+D:Dynamic     S:Static
+
+No configured ip dns servers.
+
+No.  Type  IPv6 Address                             Interface Name
+1     D    2000:23::2                               -

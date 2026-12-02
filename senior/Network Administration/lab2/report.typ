@@ -6,8 +6,6 @@
 #set text(size: 10pt)
 #set par(justify: true, leading: 0.7em)
 
-// Единое оформление листингов. Для блоков с языком bash и dockerfile Typst
-// выполняет встроенную подсветку синтаксиса.
 #let terminal(body) = block(
   width: 100%,
   fill: rgb("e1e5ea"),
@@ -45,7 +43,7 @@
 #v(6.9cm)
 
 #align(right)[
-  Работу выполнили:
+  Работу выполнил:
   #linebreak()
   Молчанов Федор Денисович P3413
   #linebreak()

@@ -1,0 +1,4 @@
+display ipv6 interface GigabitEthernet 0/0/2
+display dns server
+ping ipv6 2000:12::2E0:FCFF:FE4B:45DA
+display ipv6 routing-table

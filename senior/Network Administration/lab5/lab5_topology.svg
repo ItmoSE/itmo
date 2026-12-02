@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="510" viewBox="0 0 880 510">
+  <rect x="0" y="0" width="880" height="510" fill="#ffffff"/>
+  <g stroke="#344b61" stroke-width="2.5" fill="none">
+    <path d="M205 66 H375"/>
+    <path d="M420 92 V125 L220 170 V205"/>
+    <path d="M460 92 V125 L660 170 V205"/>
+    <path d="M220 257 V325 M660 257 V325"/>
+  </g>
+  <g stroke="#148174" stroke-width="2" stroke-dasharray="6 5" fill="none">
+    <path d="M220 377 L100 435 M220 377 V435 M220 377 L340 435 M660 377 L540 435 M660 377 V435 M660 377 L780 435"/>
+  </g>
+  <g fill="#285b89" stroke="#1c456a" stroke-width="1.5">
+    <rect x="75" y="40" width="130" height="52" rx="8"/>
+    <rect x="375" y="40" width="130" height="52" rx="8"/>
+    <rect x="155" y="205" width="130" height="52" rx="8"/>
+    <rect x="595" y="205" width="130" height="52" rx="8"/>
+  </g>
+  <g fill="#148174" stroke="#0d645b" stroke-width="1.5">
+    <rect x="165" y="325" width="110" height="52" rx="8"/>
+    <rect x="605" y="325" width="110" height="52" rx="8"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">
+    <text x="140" y="63">AC1 (S2)</text><text x="440" y="63">S1</text>
+    <text x="220" y="228">S3</text><text x="660" y="228">S4</text>
+    <text x="220" y="347">AP1</text><text x="660" y="347">AP2</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">
+    <text x="140" y="80">AC6005</text><text x="440" y="80">S5700</text>
+    <text x="220" y="245">S5700</text><text x="660" y="245">S5700</text>
+    <text x="220" y="363">AP6050DN</text><text x="660" y="363">AP6050DN</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="13" fill="#243747">
+    <text x="213" y="57">GE0/0/1</text><text x="366" y="82" text-anchor="end">GE0/0/10</text>
+    <text x="410" y="116" text-anchor="end">GE0/0/13</text><text x="470" y="116">GE0/0/14</text>
+    <text x="230" y="194">GE0/0/1</text><text x="650" y="194" text-anchor="end">GE0/0/1</text>
+    <text x="230" y="274">GE0/0/4</text><text x="670" y="274">GE0/0/4</text>
+    <text x="285" y="350" fill="#0d645b">192.168.100.63</text><text x="725" y="350" fill="#0d645b">192.168.100.134</text><text x="230" y="316">GE0/0/1</text><text x="670" y="316">GE0/0/1</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="14" fill="#243747">
+    <text x="75" y="109">Vlanif100: 192.168.100.254/24</text>
+    <text x="518" y="53">Vlanif101: 192.168.101.254/24</text>
+    <text x="518" y="73">LoopBack0: 10.0.1.1/32</text>
+    <text x="518" y="93">DHCP для STA</text>
+    <text x="75" y="128">DHCP для AP</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-size="12" font-weight="bold" fill="#243747">
+    <g fill="#f2f6f9" stroke="#526a80" stroke-width="1.5">
+      <rect x="65" y="435" width="70" height="32" rx="4"/><rect x="185" y="435" width="70" height="32" rx="4"/><rect x="305" y="435" width="70" height="32" rx="4"/>
+      <rect x="505" y="435" width="70" height="32" rx="4"/><rect x="625" y="435" width="70" height="32" rx="4"/><rect x="745" y="435" width="70" height="32" rx="4"/>
+    </g>
+    <text x="100" y="456">STA .253</text><text x="220" y="456">STA .252</text><text x="340" y="456">STA .251</text><text x="540" y="456">STA .250</text><text x="660" y="456">STA .249</text><text x="780" y="456">STA .248</text>
+    <text x="440" y="407" fill="#0d645b">HCIA-WLAN · 5 GHz</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="13" fill="#243747">
+    <path d="M65 492 h35" stroke="#344b61" stroke-width="2.5"/><text x="110" y="496">Ethernet: VLAN 100, 101</text>
+    <path d="M345 492 h35" stroke="#148174" stroke-width="2" stroke-dasharray="6 5"/><text x="390" y="496">Wi-Fi: VLAN 101</text>
+    <text x="815" y="496" text-anchor="end">VLAN 100 — управление AP</text>
+  </g>
+</svg>
