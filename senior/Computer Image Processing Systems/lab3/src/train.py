@@ -63,6 +63,7 @@ def main():
     p.add_argument('--lr', type=float, default=.001)
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--device', choices=['cpu', 'cuda'], default='cpu')
+    p.add_argument('--init-checkpoint', default=None)
     a = p.parse_args()
     if min(a.epochs, a.batch_size, a.threads, a.patience) <= 0 or a.lr <= 0:
         p.error('Числовые параметры должны быть положительными')
@@ -86,6 +87,13 @@ def main():
     clean_loader = DataLoader(train_clean, batch_size=a.batch_size, num_workers=0)
     val_loader = DataLoader(val, batch_size=a.batch_size, num_workers=0)
     model = SmallCNN().to(device)
+
+    if a.init_checkpoint:
+        checkpoint = torch.load(a.init_checkpoint, map_location=device, weights_only=True)
+        if checkpoint['classes'] != CLASSES:
+            raise ValueError('Порядок классов в checkpoint не совпадает')
+        model.load_state_dict(checkpoint['state_dict'])
+
     optimizer = torch.optim.Adam(model.parameters(), lr=a.lr, weight_decay=1e-4)
     config = dict(vars(a), python=platform.python_version(), torch=str(torch.__version__),
                   platform=platform.platform(), parameters=sum(p.numel() for p in model.parameters()),

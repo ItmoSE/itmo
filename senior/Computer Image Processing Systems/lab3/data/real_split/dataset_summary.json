@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "proportions": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "classes": [
+    "paper",
+    "rock",
+    "scissors"
+  ],
+  "counts": {
+    "paper": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    },
+    "rock": {
+      "train": 41,
+      "val": 9,
+      "test": 8
+    },
+    "scissors": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    }
+  },
+  "unique_images": 178,
+  "exact_duplicates_removed": [
+    {
+      "removed": "rock/photo_2026-10-20_18-06-32.jpg",
+      "kept": "rock/photo_2026-10-20_18-06-24.jpg"
+    },
+    {
+      "removed": "rock/photo_2026-10-20_18-06-48.jpg",
+      "kept": "rock/photo_2026-10-20_18-06-47 (2).jpg"
+    }
+  ],
+  "totals": {
+    "train": 125,
+    "val": 27,
+    "test": 26
+  }
+}

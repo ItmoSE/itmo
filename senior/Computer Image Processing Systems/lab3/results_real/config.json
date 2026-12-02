@@ -1,0 +1,18 @@
+{
+  "data": "data/real",
+  "manifest": "data/real_split/split.csv",
+  "out": "results_real",
+  "epochs": 20,
+  "batch_size": 16,
+  "threads": 4,
+  "patience": 6,
+  "lr": 0.0001,
+  "seed": 42,
+  "device": "cpu",
+  "init_checkpoint": "results/best.pt",
+  "python": "3.14.7",
+  "torch": "2.14.1+cpu",
+  "platform": "Linux-7.2.9-arch1-1-x86_64-with-glibc2.44",
+  "parameters": 89379,
+  "manifest_sha256": "87c3c67be73579e104e75bd9e3bbf3814b876ecb1db86b958935654f4733dafc"
+}
